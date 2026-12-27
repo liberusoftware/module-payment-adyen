@@ -3,7 +3,7 @@
   "name": "payment-adyen",
   "display_name": "Payment Adyen Adapter (unavailable)",
   "description": "Adyen adapter that is not available: it does not call the Adyen API and claims no payment capability.",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "category": "adapter",
   "provider": "Liberu\\Payment\\Adyen\\AdyenPaymentServiceProvider",
   "requires": {
